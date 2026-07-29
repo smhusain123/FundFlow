@@ -15,9 +15,9 @@ const Footer = () => {
                 className="group-hover:text-blue-400 transition-colors duration-300"
               />
               <span className="text-sm">
-                2024{" "}
+                2025{" "}
                 <span className="font-semibold text-white group-hover:text-blue-400 transition-colors duration-300">
-                  Abdul Samad
+                  Syed Madiha Husain
                 </span>
               </span>
             </div>
