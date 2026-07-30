@@ -33,8 +33,7 @@ The platform allows users to create fundraising campaigns, manage contributions,
 - NextAuth.js
 - Google OAuth
 
-### Payment Integration
-- Razorpay
+
 
 ## 📂 Project Structure
 
